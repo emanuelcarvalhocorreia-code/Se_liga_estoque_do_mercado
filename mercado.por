@@ -24,13 +24,20 @@ programa
 			escreva("6️⃣  - 🔍 Procurar produto pelo nome\n") 
 			escreva("7️⃣  - 💲 Mudar preço de um produto\n") 
 			escreva("8️⃣  - 💰 Ver valor total do estoque\n") 
- 
+      escreva("0️⃣  - 🚪 Fechar o programa\n") 
+			escreva("\n👉 Digite o número da opção e aperte ENTER: ") 
+			leia(opcao) 
+
+			escolha (opcao) 
 
 
 
 
 
 
-       }
+
+        
+          {}
+        }
      }
   }
