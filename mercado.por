@@ -19,11 +19,18 @@ programa
 			escreva("1️⃣  - 📦 Cadastrar produto novo\n") 
 			escreva("2️⃣  - 📥 Anotar entrada de produtos\n") 
 			escreva("3️⃣  - 📤 Anotar saída de produtos\n") 
+      escreva("4️⃣  - 📋 Ver todos os produtos no estoque\n") 
+			escreva("5️⃣  - ⚠️  Ver produtos que estão acabando\n") 
+			escreva("6️⃣  - 🔍 Procurar produto pelo nome\n") 
+			escreva("7️⃣  - 💲 Mudar preço de um produto\n") 
+			escreva("8️⃣  - 💰 Ver valor total do estoque\n") 
+ 
 
 
+
+
+
+
+       }
      }
-
-
-
-     }
-
+  }
