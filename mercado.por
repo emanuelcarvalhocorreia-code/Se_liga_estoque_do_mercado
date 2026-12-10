@@ -29,15 +29,20 @@ programa
 			leia(opcao) 
 
 			escolha (opcao) 
+			{ 
+				caso 1: cadastrarProduto() 
+        pare 
+				caso 2: anotarEntrada() 
+        pare 
 
 
 
+              
 
-
-
-
-        
-          {}
+             }
+          }
         }
      }
+    {
   }
+  
